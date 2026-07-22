@@ -21,7 +21,6 @@ Frontend:
 
 - Create shopping items
 - List all items
-- Update items
 - Delete items
 - Mark items as purchased
 - Search items
