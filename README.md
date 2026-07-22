@@ -23,17 +23,9 @@ Frontend:
 - List all items
 - Delete items
 - Mark items as purchased
-- Search items
 
 ## Project Purpose
 
 The main goal of this project was to learn how a complete application works, connecting a frontend with a backend API and a database.
 
 I built this project to improve my knowledge of REST APIs, CRUD operations, HTTP methods, and backend development.
-
-## How to run
-
-Clone this repository:
-
-```bash
-git clone https://github.com/your-username/api-crud-shopping-list.git
